@@ -4,12 +4,6 @@ A Streamlit web app that generates LinkedIn posts using **few-shot prompting** w
 
 ---
 
-## Demo
-
-![App Screenshot](https://via.placeholder.com/800x400?text=LinkedIn+Post+Generator)
-
----
-
 ## How It Works
 
 1. **Preprocess** (`preprocess.py`) — Raw LinkedIn posts are enriched using the LLM to extract metadata (line count, language, tags). Tags are then unified and normalized into a clean, consistent set.
